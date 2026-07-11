@@ -1,2 +1,7 @@
 # Badges 2gf fe 
-dfdsfdsf
+ nghfg h
+ DD H
+ R
+
+ ERE
+ R
